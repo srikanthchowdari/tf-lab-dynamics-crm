@@ -1,0 +1,10 @@
+# Ansible playbook for CRA (app back-end) role configuration.
+# Targets: hosts tagged Role=CRA in the lab environment
+# Tasks:
+#   - Retrieve SSL cert PFX and domain credentials from Secrets Manager
+#   - Install / verify Dynamics CRM async service and deployment service
+#   - Configure SSL bindings on :12443 and :6443
+#   - Set service account identity for CRM services (from Secrets Manager)
+#   - Apply service configuration from template (ansible/templates/cra-services.j2)
+#   - Restart CRM services if configuration changed (handlers)
+#   - Validate: TCP connectivity on :12443 and :6443 responds

@@ -1,0 +1,11 @@
+# Ansible playbook for CRW (web front-end) role configuration.
+# Targets: hosts tagged Role=CRW in the lab environment
+# Tasks:
+#   - Retrieve SSL cert PFX and domain credentials from Secrets Manager
+#   - Install / verify IIS features required by Dynamics CRM web front-end
+#   - Deploy SSL certificate binding to IIS (cert thumbprint from SSM)
+#   - Configure IIS application pool identity (CRM service account)
+#   - Set IIS bindings: HTTPS :443 with host header
+#   - Apply web.config from template (ansible/templates/web.config.j2)
+#   - Restart IIS if configuration changed (handlers)
+#   - Validate: HTTP health check returns 200 on localhost

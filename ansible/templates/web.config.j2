@@ -1,0 +1,8 @@
+{# Jinja2 template for IIS web.config on CRW servers.
+   Variables injected by ansible/playbooks/crw.yml:
+     - crm_domain_name      : Active Directory domain name
+     - crm_app_alb_dns      : ALB-App internal DNS name (for CRM server URL)
+     - crm_app_port_async   : 12443
+     - crm_app_port_deploy  : 6443
+     - ssl_cert_thumbprint  : certificate thumbprint from SSM
+#}

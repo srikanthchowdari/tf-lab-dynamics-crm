@@ -1,0 +1,12 @@
+# Ansible playbook for SQL Server role configuration.
+# Targets: hosts tagged Role=SQL in the lab environment
+# Tasks:
+#   - Retrieve SQL SA password and domain credentials from Secrets Manager
+#   - Verify SQL Server service is running under the correct service account
+#   - Verify D: (data) and E: (log) drives are initialized, formatted NTFS, and labelled
+#   - Configure SQL Server default data/log file paths to D:\Data and E:\Logs
+#   - Configure SQL Server memory (max server memory) appropriate for t3.large
+#   - Enable SQL Server Agent
+#   - Configure SSRS: set service account, initialize report server database
+#   - Set Windows Firewall rules: allow :1433 from CRA subnet, :1434 from CRW/CRA subnets
+#   - Validate: SQL Server connection test succeeds with CRM service account

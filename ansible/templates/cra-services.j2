@@ -1,0 +1,7 @@
+{# Jinja2 template for Dynamics CRM service configuration on CRA servers.
+   Variables injected by ansible/playbooks/cra.yml:
+     - crm_service_account  : domain\serviceaccount for CRM services
+     - sql_server_dns        : DNS name of SQL EC2 (route53.tf internal record)
+     - crm_database_name    : Dynamics CRM organisation database name
+     - ssl_cert_thumbprint  : certificate thumbprint from SSM
+#}

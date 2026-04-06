@@ -1,0 +1,27 @@
+version: 0.0
+os: windows
+
+files:
+  - source: /
+    destination: C:\CRMDeploy\Revision
+
+hooks:
+  BeforeInstall:
+    - location: scripts/before-install.ps1
+      timeout: 300
+      runas: Administrator
+
+  AfterInstall:
+    - location: scripts/after-install.ps1
+      timeout: 300
+      runas: Administrator
+
+  ApplicationStart:
+    - location: scripts/application-start.ps1
+      timeout: 300
+      runas: Administrator
+
+  ValidateService:
+    - location: scripts/validate-service.ps1
+      timeout: 120
+      runas: Administrator

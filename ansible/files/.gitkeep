@@ -1,0 +1,2 @@
+# Placeholder to track the ansible/files/ directory in git.
+# Static files (e.g. PowerShell modules, license files) deployed by Ansible playbooks go here.

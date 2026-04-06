@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"data=open\\('/c/Users/spriy/OneDrive/Documents/projects/tf-lab-dynamics-crm/.github/workflows/terraform-apply.yml','rb'\\).read\\(\\); print\\('First 6 bytes:', data[:6].hex\\(\\)\\); print\\('Has BOM:', data[:3]==b'\\\\xef\\\\xbb\\\\xbf'\\)\")",
+      "Bash(python3 -c \"data=open\\('C:/Users/spriy/OneDrive/Documents/projects/tf-lab-dynamics-crm/.github/workflows/terraform-apply.yml','rb'\\).read\\(\\); print\\('First 6 bytes:', data[:6].hex\\(\\)\\); print\\('Has BOM:', data[:3]==b'\\\\xef\\\\xbb\\\\xbf'\\)\")",
+      "Bash(python3 -c ':*)",
+      "Bash(python3)"
+    ]
+  }
+}
